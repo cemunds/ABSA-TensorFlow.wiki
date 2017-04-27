@@ -13,7 +13,7 @@ Link to the Virtual Machine : https://mega.nz/#!0jQSRQyS!cADO4Nzx-JGxs_eEnDBibt8
         "post_message_parsed": "",
         "noun_phrases": [],
         "entities": [],
-        "opinion":
+        "opinion": [
                 (entity, aspect, sentiment),  
                 (entity, aspect, sentiment),  
                 (entity, aspect, sentiment)  
